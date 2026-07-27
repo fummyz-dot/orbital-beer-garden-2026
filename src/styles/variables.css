@@ -1,0 +1,31 @@
+:root {
+  --space-950: #02050a;
+  --space-900: #050a12;
+  --space-850: #07111d;
+  --space-800: #091827;
+  --navy-700: #0d2940;
+  --earth-500: #1474a8;
+  --earth-300: #76c9ed;
+  --ice-100: #eaf4f8;
+  --silver-100: #edf0f1;
+  --silver-300: #b7c0c5;
+  --silver-500: #7f8a91;
+  --gold-300: #dfbf80;
+  --gold-400: #cfa55c;
+  --gold-500: #af8240;
+  --white: #ffffff;
+  --ink: #101820;
+  --ink-soft: #4b5861;
+  --line-light: rgba(255, 255, 255, 0.16);
+  --line-dark: rgba(10, 26, 38, 0.15);
+  --font-sans: "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Yu Gothic",
+    "YuGothic", Arial, sans-serif;
+  --font-serif: "Iowan Old Style", "Baskerville", "Times New Roman",
+    "Yu Mincho", "YuMincho", serif;
+  --font-size-small: 0.9rem;
+  --line-height-small: 1.5;
+  --container: 1240px;
+  --gutter: clamp(22px, 4vw, 64px);
+  --section-space: clamp(96px, 11vw, 172px);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
