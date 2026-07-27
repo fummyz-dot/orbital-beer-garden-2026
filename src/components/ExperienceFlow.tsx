@@ -15,26 +15,26 @@ const experienceImages: Array<{
   variant: string;
 }> = [
   {
-    step: "ステップ 02",
-    englishStep: "STEP 02",
+    step: "03",
     label: "ロケットへ搭乗",
-    englishLabel: "BOARDING",
+    englishStep: "",
+    englishLabel: "",
     image: siteImages.experience.boarding,
     variant: "boarding",
   },
   {
     step: "ステップ 04",
-    englishStep: "STEP 04",
+    englishStep: "",
     label: "ステーションへ接続",
-    englishLabel: "DOCKING",
+    englishLabel: "",
     image: siteImages.experience.docking,
     variant: "docking",
   },
   {
     step: "ステップ 05",
-    englishStep: "STEP 05",
+    englishStep: "",
     label: "船外テラスへ移動",
-    englishLabel: "AIRLOCK",
+    englishLabel: "",
     image: siteImages.experience.airlock,
     variant: "airlock",
   },

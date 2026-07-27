@@ -42,10 +42,6 @@ export function ExtraVehicularTerrace() {
               className="eva-terrace__image"
               sizes="(max-width: 767px) calc(100vw - 44px), 56vw"
             />
-            <p aria-hidden="true">
-              EVBT / TERRACE 02
-              <span>TETHER VERIFIED</span>
-            </p>
           </Reveal>
 
           <Reveal className="eva-terrace__copy" delay={90}>

@@ -40,9 +40,6 @@ function FeatureVisual({
         className="feature-visual__image"
         sizes="(max-width: 767px) calc(100vw - 44px), 55vw"
       />
-      <span className="feature-visual__data" aria-hidden="true">
-        OBG / {type.toUpperCase()}
-      </span>
       <span className="feature-visual__corner" aria-hidden="true">
         <i />
       </span>

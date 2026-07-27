@@ -40,7 +40,6 @@ export function Concept() {
               {...siteImages.concept}
               sizes="(max-width: 767px) calc(100vw - 44px), 42vw"
             />
-            <p aria-hidden="true">ORBITAL CHEERS TEST / 2,800</p>
           </div>
         </Reveal>
         <Reveal className="concept__body" delay={120}>
