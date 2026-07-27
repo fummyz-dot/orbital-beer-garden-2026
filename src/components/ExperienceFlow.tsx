@@ -112,10 +112,6 @@ export function ExperienceFlow() {
             </Reveal>
           ))}
         </div>
-        <Reveal className="experience__note">
-          <span aria-hidden="true">*</span>
-          ※二次会会場までの送迎は含まれておりません。
-        </Reveal>
       </div>
     </section>
   );

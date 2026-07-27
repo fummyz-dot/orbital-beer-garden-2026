@@ -48,7 +48,6 @@ function MenuList({
 
 function FoodMedia({
   type,
-  label,
   image,
 }: {
   type: "food" | "drink";
@@ -76,10 +75,6 @@ function FoodMedia({
         {...image}
         sizes="(max-width: 767px) calc(100vw - 44px), 50vw"
       />
-      <p aria-hidden="true">
-        <span>{label}</span>
-        <span>400km ABOVE</span>
-      </p>
     </div>
   );
 }
