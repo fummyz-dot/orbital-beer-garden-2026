@@ -11,7 +11,7 @@ export const statusItems = [
   { label: "地上天候", value: "晴天", english: "CLEAR" },
   {
     label: "軌道上天候",
-    value: "宇宙空間につき常時晴天",
+    value: "常時晴天",
     english: "ALWAYS CLEAR",
   },
   {

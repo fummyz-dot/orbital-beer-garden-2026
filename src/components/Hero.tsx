@@ -1,4 +1,5 @@
 import { siteImages } from "../data/images";
+import { ProtectedText } from "./ProtectedText";
 import { ResponsiveImage } from "./ResponsiveImage";
 
 type HeroProps = {
@@ -63,8 +64,9 @@ export function Hero({ onReservation }: HeroProps) {
             <span>地球を眺めて、生ビールとBBQ。</span>
           </p>
           <p className="hero__humor">
-            <span>本日は、</span>
-            <span>異星系のお客様もご来店中です。</span>
+            <ProtectedText>
+              本日は、異星系のお客様もご来店中です。
+            </ProtectedText>
           </p>
           <div className="hero__actions">
             <a className="button button--gold" href="#plan">
