@@ -9,23 +9,29 @@ export function Faq() {
   return (
     <section id="faq" className="faq section--light" aria-labelledby="faq-title">
       <div className="container faq__layout">
-        <Reveal>
-          <SectionHeading
-            eyebrow="FAQ / QUESTIONS & ANSWERS"
-            title="よくある質問"
-            titleId="faq-title"
-            description="ご搭乗前によくお寄せいただく質問をまとめています。"
-            icon="alien"
-            badge="ご案内"
-          />
-          <div className="faq__contact">
+        <div className="faq__side">
+          <Reveal>
+            <SectionHeading
+              eyebrow="FAQ / QUESTIONS & ANSWERS"
+              title="よくある質問"
+              titleLines={["よくある", "質問"]}
+              titleId="faq-title"
+              icon="alien"
+              badge="ご案内"
+            />
+          </Reveal>
+          <p className="faq__description">
+            <span>ご搭乗前によくお寄せいただく質問を</span>
+            <span>まとめています。</span>
+          </p>
+          <Reveal className="faq__contact">
             <span>
               搭乗サポート窓口
               <small aria-hidden="true">MISSION SUPPORT DESK</small>
             </span>
             <p>その他のご質問は、事前説明会にて承ります。</p>
-          </div>
-        </Reveal>
+          </Reveal>
+        </div>
         <Reveal className="faq__list">
           {faqItems.map((item, index) => {
             const isOpen = openIndex === index;
