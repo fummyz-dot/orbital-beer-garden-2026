@@ -15,7 +15,7 @@ const experienceImages: Array<{
   variant: string;
 }> = [
   {
-    step: "03",
+    step: "ステップ 03",
     label: "ロケットへ搭乗",
     englishStep: "",
     englishLabel: "",
