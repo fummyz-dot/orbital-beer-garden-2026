@@ -113,8 +113,7 @@ export function DepartureCountdown({
       const correctViewport =
         variant === "header"
           ? window.matchMedia("(min-width: 981px)").matches
-          : window.matchMedia("(max-width: 980px)").matches &&
-            stage.closest(".mobile-menu--open") !== null;
+          : window.matchMedia("(max-width: 980px)").matches;
       const isVisible =
         correctViewport &&
         rect.width > 0 &&

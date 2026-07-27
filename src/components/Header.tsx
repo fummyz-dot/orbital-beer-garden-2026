@@ -53,41 +53,47 @@ export function Header({ onReservation }: HeaderProps) {
       <header
         className={`site-header${scrolled ? " site-header--scrolled" : ""}`}
       >
-        <a className="site-header__brand" href="#top" aria-label="ページ上部へ">
-          <Logo />
-        </a>
+        <div className="site-header__primary">
+          <a className="site-header__brand" href="#top" aria-label="ページ上部へ">
+            <Logo />
+          </a>
 
-        <nav
-          className="site-header__desktop-nav"
-          aria-label="メインナビゲーション"
-        >
-          <DepartureCountdown variant="header" />
-          {navigation.map((item) => (
-            <a key={item.href} href={item.href}>
-              {item.label}
-            </a>
-          ))}
-          <button
-            className="button button--header"
-            type="button"
-            onClick={onReservation}
+          <nav
+            className="site-header__desktop-nav"
+            aria-label="メインナビゲーション"
           >
-            ご予約
-          </button>
-        </nav>
+            <DepartureCountdown variant="header" />
+            {navigation.map((item) => (
+              <a key={item.href} href={item.href}>
+                {item.label}
+              </a>
+            ))}
+            <button
+              className="button button--header"
+              type="button"
+              onClick={onReservation}
+            >
+              ご予約
+            </button>
+          </nav>
 
-        <button
-          ref={menuButtonRef}
-          className={`menu-toggle${menuOpen ? " menu-toggle--open" : ""}`}
-          type="button"
-          aria-expanded={menuOpen}
-          aria-controls="mobile-menu"
-          aria-label={menuOpen ? "メニューを閉じる" : "メニューを開く"}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          <span />
-          <span />
-        </button>
+          <button
+            ref={menuButtonRef}
+            className={`menu-toggle${menuOpen ? " menu-toggle--open" : ""}`}
+            type="button"
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
+            aria-label={menuOpen ? "メニューを閉じる" : "メニューを開く"}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span />
+            <span />
+          </button>
+        </div>
+
+        <div className="site-header__mobile-countdown">
+          <DepartureCountdown variant="mobile" />
+        </div>
 
         <div
           id="mobile-menu"
@@ -99,7 +105,6 @@ export function Header({ onReservation }: HeaderProps) {
               サイト内メニュー
               <span aria-hidden="true">NAVIGATION / OBG 2026</span>
             </p>
-            <DepartureCountdown variant="mobile" />
             {navigation.map((item, index) => (
               <a
                 key={item.href}
