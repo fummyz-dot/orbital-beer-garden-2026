@@ -113,11 +113,11 @@ export function ExtraVehicularTerrace() {
               <small aria-hidden="true">EXTRA VEHICULAR SERVICE NOTES</small>
             </p>
           </div>
-          <ul>
+          <ol>
             {extraVehicularTerrace.cautions.map((item) => (
               <li key={item}>{item}</li>
             ))}
-          </ul>
+          </ol>
         </Reveal>
       </div>
     </section>

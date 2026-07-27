@@ -1961,6 +1961,11 @@ a {
 .eva-terrace__main,
 .eva-terrace__option,
 .eva-terrace__caution {
+  position: relative;
+  z-index: 1;
+}
+
+.eva-terrace__caution {
   display: block;
   margin-top: 24px;
   padding: clamp(30px, 4vw, 48px);
@@ -2072,7 +2077,13 @@ a {
 }
 
 .eva-terrace__title-row > p small,
-.eva-terrace__price > span small,
+.eva-terrace__price > span small {
+  display: block;
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: var(--font-size-small);
+  letter-spacing: 0.15em;
+}
 .eva-terrace__caution-heading p small {
   display: block;
   margin-top: 5px;
@@ -2299,36 +2310,6 @@ a {
 
 .eva-terrace__included li span {
   color: var(--gold-300);
-}
-
-.eva-terrace__caution {
-  display: grid;
-  grid-template-columns: 265px 1fr;
-  gap: 35px;
-  margin-top: 18px;
-  padding: 30px 34px;
-  border: 1px solid rgba(228, 201, 143, 0.17);
-  background: rgba(228, 201, 143, 0.035);
-}
-
-.eva-terrace__caution-heading p {
-  margin-top: 11px;
-  color: rgba(255, 255, 255, 0.36);
-  font-size: var(--font-size-small);
-  line-height: var(--line-height-small);
-  letter-spacing: 0.04em;
-}
-
-.eva-terrace__caution ul {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px 28px;
-}
-
-.eva-terrace__caution li {
-  color: rgba(255, 255, 255, 0.48);
-  font-size: var(--font-size-small);
-  line-height: 1.75;
 }
 
 /* Experience */
@@ -4297,9 +4278,14 @@ a {
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   }
 
-  .eva-terrace__caution {
-    grid-template-columns: 1fr;
-    gap: 22px;
+   .eva-terrace__caution-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .eva-terrace__caution ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .concept::before {
@@ -4696,13 +4682,20 @@ a {
     gap: 24px;
   }
 
-  .eva-terrace__included ul,
-  .eva-terrace__caution ul {
+  .eva-terrace__included ul {
+    grid-template-columns: 1fr;
+  }
+
+  .eva-terrace__caution ol {
     grid-template-columns: 1fr;
   }
 
   .eva-terrace__caution {
-    padding: 25px 22px;
+    padding: 26px 22px;
+  }
+
+  .eva-terrace__caution li {
+    min-height: auto;
   }
 
   .experience__time {
