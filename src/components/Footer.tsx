@@ -77,7 +77,7 @@ export function Footer({ onReservation }: FooterProps) {
             <small aria-hidden="true">FICTIONAL WEBSITE NOTICE</small>
           </span>
           <p>
-            本サイトは、友人間のイベントを目的として制作された架空のWebサイトです。掲載されている施設、料金、運航情報、サービスおよび運営会社は実在しません。
+            本サイトは、架空のWebサイトです。掲載されている施設、料金、運航情報、サービスおよび運営会社は実在しません。
           </p>
         </div>
 

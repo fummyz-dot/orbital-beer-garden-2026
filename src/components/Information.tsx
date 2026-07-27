@@ -49,7 +49,7 @@ export function Information() {
               </span>
               <h3>ORBITAL GATE TOKYO</h3>
               <p>
-                <span>国内宇宙港 第2ターミナル</span>
+                <span>国内宇宙港 青海第2ターミナル</span>
                 <span>
                   ご搭乗<ProtectedText>180分</ProtectedText>前までにお越しください。
                 </span>

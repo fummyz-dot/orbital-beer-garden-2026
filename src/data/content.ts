@@ -128,7 +128,7 @@ export const campaigns = [
 export const information = [
   ["名称", "ORBITAL BEER GARDEN 2026"],
   ["開催期間", "2026年8月1日～2026年8月31日"],
-  ["出発地", "ORBITAL GATE TOKYO 国内宇宙港"],
+  ["出発地", "ORBITAL GATE TOKYO 国内宇宙港 青海第2ターミナル"],
   ["営業時間", "1日2便　第1便 16:30出発 ／ 第2便 19:30出発"],
   ["滞在時間", "約6時間"],
   ["船外BBQ時間", "90分"],
