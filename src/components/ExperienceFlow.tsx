@@ -8,33 +8,25 @@ import { SectionHeading } from "./SectionHeading";
 
 const experienceImages: Array<{
   step: string;
-  englishStep: string;
   label: string;
-  englishLabel: string;
   image: SiteImage;
   variant: string;
 }> = [
   {
     step: "ステップ 03",
     label: "ロケットへ搭乗",
-    englishStep: "",
-    englishLabel: "",
     image: siteImages.experience.boarding,
     variant: "boarding",
   },
   {
     step: "ステップ 04",
-    englishStep: "",
     label: "ステーションへ接続",
-    englishLabel: "",
     image: siteImages.experience.docking,
     variant: "docking",
   },
   {
     step: "ステップ 05",
-    englishStep: "",
     label: "船外テラスへ移動",
-    englishLabel: "",
     image: siteImages.experience.airlock,
     variant: "airlock",
   },
@@ -99,14 +91,12 @@ export function ExperienceFlow() {
                 {...item.image}
                 sizes="(max-width: 767px) calc(100vw - 44px), 33vw"
               />
-              <p>
-                <span>
+              <p className="experience-media__caption">
+                <span className="experience-media__caption-step">
                   {item.step}
-                  <small aria-hidden="true">{item.englishStep}</small>
                 </span>
-                <strong>
+                <strong className="experience-media__caption-label">
                   <ProtectedText>{item.label}</ProtectedText>
-                  <small aria-hidden="true">{item.englishLabel}</small>
                 </strong>
               </p>
             </Reveal>

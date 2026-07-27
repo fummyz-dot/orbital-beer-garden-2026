@@ -2515,7 +2515,7 @@ a {
   background: radial-gradient(circle at 30% 20%, #2187b4, #083963 45%, #03121d 72%);
 }
 
-.experience-media > p {
+.experience-media__caption {
   position: absolute;
   z-index: 4;
   right: 20px;
@@ -2524,12 +2524,12 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: var(--white);
-  font-family: var(--font-serif);
   gap: 20px;
+  color: var(--white);
 }
 
-.experience-media > p span {
+.experience-media__caption-step {
+  flex: 0 0 auto;
   color: var(--gold-300);
   font-family: var(--font-sans);
   font-size: var(--font-size-small);
@@ -2537,22 +2537,14 @@ a {
   letter-spacing: 0.14em;
 }
 
-.experience-media > p strong {
+.experience-media__caption-label {
+  min-width: 0;
+  color: var(--white);
   font-family: var(--font-serif);
   font-size: var(--font-size-small);
   font-weight: 500;
   line-height: 1.3;
   text-align: right;
-}
-
-.experience-media > p small {
-  display: block;
-  margin-top: 3px;
-  color: rgba(255, 255, 255, 0.47);
-  font-family: var(--font-sans);
-  font-size: var(--font-size-small);
-  font-weight: 600;
-  letter-spacing: 0.12em;
 }
 
 .experience__note {
@@ -4920,7 +4912,7 @@ a {
     aspect-ratio: 4 / 3;
   }
 
-  .experience-media > p strong {
+  .experience-media__caption-label {
     max-width: 65%;
     font-size: var(--font-size-small);
   }
