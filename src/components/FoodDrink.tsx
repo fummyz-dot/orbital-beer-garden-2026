@@ -1,9 +1,21 @@
-import { drinkItems, foodItems } from "../data/menu";
+import {
+  drinkItems,
+  foodItems,
+  signatureMenuItems,
+  type SignatureMenuItem,
+} from "../data/menu";
 import { siteImages, type SiteImage } from "../data/images";
 import { ProtectedText } from "./ProtectedText";
 import { Reveal } from "./Reveal";
 import { ResponsiveImage } from "./ResponsiveImage";
 import { SectionHeading } from "./SectionHeading";
+
+const signatureMenuImages: Record<SignatureMenuItem["id"], SiteImage> = {
+  caprese: siteImages.food.signatureCaprese,
+  sausage: siteImages.food.signatureSausage,
+  lager: siteImages.food.signatureLager,
+  stout: siteImages.food.signatureStout,
+};
 
 function MenuList({
   title,
@@ -30,13 +42,11 @@ function MenuList({
       <ul>
         {items.map((item, index) => {
           const name = typeof item === "string" ? item : item.name;
-          const english = typeof item === "string" ? undefined : item.english;
           return (
             <li key={name}>
               <span>{String(index + 1).padStart(2, "0")}</span>
               <strong>
                 {name}
-                {english && <small aria-hidden="true">{english}</small>}
               </strong>
             </li>
           );
@@ -135,7 +145,8 @@ export function FoodDrink() {
               宇宙人マーク入りの専用ジョッキに、銀河の渦をイメージしたきめ細かな泡。
             </p>
             <p>
-              青い地球を眺めながら、地上と変わらない安心感と、地上では味わえない一杯をお楽しみください。
+              青い地球を眺めながら、地上と変わらない安心感と、<br />
+              地上では味わえない一杯をお楽しみください。
             </p>
           </div>
           <aside className="drink-story__note">
@@ -153,6 +164,52 @@ export function FoodDrink() {
             <li>※飲み過ぎた場合も、地球は回り続けます</li>
           </ul>
         </Reveal>
+
+        <section
+          className="signature-menu"
+          aria-labelledby="signature-menu-title"
+        >
+          <Reveal as="header" className="signature-menu__heading">
+            <p aria-hidden="true">
+              SIGNATURE MENU / ORBITAL SPECIALTIES
+            </p>
+            <h3 id="signature-menu-title">
+              宇宙でしか成立しない、4つの名物。
+            </h3>
+            <p>
+              料理は浮き、煙は周回し、ビールは重力まで味方につけます。
+            </p>
+          </Reveal>
+          <div className="signature-menu__grid">
+            {signatureMenuItems.map((item, index) => (
+              <Reveal
+                as="article"
+                className="signature-menu-card"
+                delay={index * 70}
+                key={item.id}
+              >
+                <div className="signature-menu-card__media">
+                  <ResponsiveImage
+                    {...signatureMenuImages[item.id]}
+                    className="signature-menu-card__image"
+                    sizes="(max-width: 767px) calc(100vw - 44px), 42vw"
+                  />
+                </div>
+                <div className="signature-menu-card__body">
+                  <p className="signature-menu-card__english">
+                    {item.english}
+                  </p>
+                  <h4>
+                    <ProtectedText>{item.name}</ProtectedText>
+                  </h4>
+                  <p className="signature-menu-card__description">
+                    {item.description}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
 
         <div className="food-drink__grid">
           <Reveal>
@@ -177,9 +234,6 @@ export function FoodDrink() {
           <p>
             すべてのドリンクは、船外活動対応の専用加圧ジョッキで提供されます。
           </p>
-          <small aria-hidden="true">
-            PRESSURIZED SERVING SYSTEM / OBG-PSS 04
-          </small>
         </Reveal>
       </div>
     </section>

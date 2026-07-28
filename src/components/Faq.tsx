@@ -27,7 +27,6 @@ export function Faq() {
           <Reveal className="faq__contact">
             <span>
               搭乗サポート窓口
-              <small aria-hidden="true">MISSION SUPPORT DESK</small>
             </span>
             <p>その他のご質問は、事前説明会にて承ります。</p>
           </Reveal>

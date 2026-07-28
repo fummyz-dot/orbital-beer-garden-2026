@@ -12,9 +12,9 @@ const featureImages: Record<string, SiteImage> = {
 };
 
 const featureSpecs = [
-  { label: "約12分で地球低軌道へ", english: "12 MIN / LOW EARTH ORBIT" },
-  { label: "地球側24席", english: "24 SEATS / EARTH-SIDE VIEW" },
-  { label: "90分飲み放題", english: "90 MIN / FREE-FLOW DRINKS" },
+  { label: "約12分で地球低軌道へ", english: "" },
+  { label: "地球側24席", english: "" },
+  { label: "90分飲み放題", english: "" },
 ] as const;
 
 function FeatureVisual({
@@ -85,7 +85,6 @@ export function Features() {
                     <strong>
                       <ProtectedText>{spec.label}</ProtectedText>
                     </strong>
-                    <small aria-hidden="true">{spec.english}</small>
                   </span>
                 </Reveal>
               </article>

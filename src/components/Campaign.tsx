@@ -38,13 +38,11 @@ export function Campaign({ onReservation }: CampaignProps) {
                 <div className="campaign-card__meta">
                   <p className="campaign-card__label">
                     期間限定優待
-                    <small aria-hidden="true">LIMITED OFFER</small>
                   </p>
                   <span className="ui-badge">{campaign.badge}</span>
                 </div>
                 <h3>
                   {campaign.title}
-                  <small aria-hidden="true">{campaign.englishTitle}</small>
                 </h3>
                 {index === 2 && (
                   <div className="campaign-card__media">

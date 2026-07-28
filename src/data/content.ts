@@ -8,24 +8,24 @@ export const navigation = [
 ];
 
 export const statusItems = [
-  { label: "地上天候", value: "晴天", english: "CLEAR" },
+  { label: "地上天候", value: "晴天", english: "" },
   {
     label: "軌道上天候",
     value: "常時晴天",
-    english: "ALWAYS CLEAR",
+    english: "",
   },
   {
     label: "ドッキング状況",
     value: "ドッキング可能",
-    english: "AVAILABLE",
+    english: "",
   },
   {
     label: "地球観賞状況",
     value: "観賞条件：良好",
-    english: "EXCELLENT",
+    english: "",
   },
-  { label: "BBQ設備", value: "正常", english: "NORMAL" },
-  { label: "ビール残量", value: "98.7%", english: "REMAINING" },
+  { label: "BBQ設備", value: "正常", english: "" },
+  { label: "ビール残量", value: "98.7%", english: "" },
 ];
 
 export const features = [

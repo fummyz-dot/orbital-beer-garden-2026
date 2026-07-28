@@ -88,9 +88,6 @@ export function Hero({ onReservation }: HeroProps) {
           <p>
             <span>
               開催期間
-              <small className="english-caption" aria-hidden="true">
-                SEASON
-              </small>
             </span>
             <strong className="hero__meta-value nowrap">
               2026年 夏季限定
@@ -99,24 +96,18 @@ export function Hero({ onReservation }: HeroProps) {
           <p>
             <span>
               開催条件
-              <small className="english-caption" aria-hidden="true">
-                CONDITIONS
-              </small>
             </span>
             <strong className="hero__meta-value nowrap">
               地上400km・完全予約制
             </strong>
           </p>
-          <p className="hero__price">
+          <p>
             <span>
               料金
-              <small className="english-caption" aria-hidden="true">
-                FARE / PER PERSON
-              </small>
             </span>
             <strong className="hero__price-value nowrap">
               <small>お一人様</small>
-              <b>8,000,000</b>
+              8,000,000
               <small>円（税込）から</small>
             </strong>
           </p>

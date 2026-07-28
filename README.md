@@ -83,9 +83,14 @@ npm run deploy
 | 船外テラス特別体験 | `public/images/experience/extra-vehicular-beer-terrace` | 1500 × 1000 | 3:2 |
 | FOOD | `public/images/food/orbital-bbq` | 1400 × 1050 | 4:3 |
 | DRINK | `public/images/food/orbital-draft-beer-v2` | 1400 × 1050 | 4:3 |
+| SIGNATURE MENU 無重力カプレーゼ | `public/images/food/menu/zero-gravity-caprese` | 1448 × 1086 | 4:3 |
+| SIGNATURE MENU 軌道上スモークソーセージ | `public/images/food/menu/orbital-smoked-sausage` | 1448 × 1086 | 4:3 |
+| SIGNATURE MENU 地球一周ラガー | `public/images/food/menu/earth-orbit-lager` | 1448 × 1086 | 4:3 |
+| SIGNATURE MENU ブラックホール・スタウト | `public/images/food/menu/black-hole-stout` | 1448 × 1086 | 4:3 |
 | PREMIUM PLAN | `public/images/plans/premium-earth-view` | 1400 × 1050 | 4:3 |
 | PRIVATE PLAN | `public/images/plans/private-station` | 1400 × 1050 | 4:3 |
 | CAMPAIGN | `public/images/campaign/earth-photo-session` | 1500 × 1000 | 3:2 |
+| 出発ターミナル | `public/images/access/orbital-beer-garden-terminal` | 1672 × 941 | 16:9 |
 
 ヒーローは `loading="eager"` と `fetchPriority="high"`、その他の管理画像は `loading="lazy"` と `decoding="async"` を使用します。トリミング位置は `src/data/images.ts` の `objectPosition` と `mobileObjectPosition` で調整してください。
 

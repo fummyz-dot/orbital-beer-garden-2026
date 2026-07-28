@@ -1,6 +1,8 @@
 import { information } from "../data/content";
+import { siteImages } from "../data/images";
 import { ProtectedText } from "./ProtectedText";
 import { Reveal } from "./Reveal";
+import { ResponsiveImage } from "./ResponsiveImage";
 import { SectionHeading } from "./SectionHeading";
 
 export function Information() {
@@ -32,15 +34,14 @@ export function Information() {
               ))}
             </dl>
           </Reveal>
-          <Reveal className="information__map" delay={100}>
-            <div className="information__map-visual" role="img" aria-label="ORBITAL GATE TOKYOの抽象アクセスマップ">
-              <span className="information__map-grid" />
-              <span className="information__map-orbit" />
-              <span className="information__map-point">
-                <i />
-              </span>
-              <p>ORBITAL<br />GATE<br />TOKYO</p>
-              <small>35.6762° N / 139.6503° E</small>
+          <Reveal className="information__terminal" delay={100}>
+            <div className="information__terminal-visual">
+              <ResponsiveImage
+                {...siteImages.information.terminal}
+                className="information__terminal-image"
+                sizes="(max-width: 980px) calc(100vw - 44px), 42vw"
+                mobileBreakpoint={980}
+              />
             </div>
             <div className="information__access">
               <span>
@@ -51,7 +52,7 @@ export function Information() {
               <p>
                 <span>国内宇宙港 青海第2ターミナル</span>
                 <span>
-                  ご搭乗<ProtectedText>180分</ProtectedText>前までにお越しください。
+                  ご搭乗 180分前までにお越しください。
                 </span>
               </p>
             </div>

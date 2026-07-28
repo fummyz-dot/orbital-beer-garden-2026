@@ -44,13 +44,9 @@ export function Plans({ onReservation }: PlansProps) {
               )}
               <p className="plan-card__index">
                 プラン {String(index + 1).padStart(2, "0")}
-                <small aria-hidden="true">
-                  ORBIT CLASS / {String(index + 1).padStart(2, "0")}
-                </small>
               </p>
               <h3>
                 <ProtectedText>{plan.name}</ProtectedText>
-                <small aria-hidden="true">{plan.englishName}</small>
               </h3>
               <p className="plan-card__description">
                 <ProtectedText>{plan.description}</ProtectedText>

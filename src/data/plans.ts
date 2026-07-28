@@ -11,7 +11,7 @@ export type Plan = {
 export const plans: Plan[] = [
   {
     name: "スタンダード軌道プラン",
-    englishName: "STANDARD ORBIT PLAN",
+    englishName: "",
     price: "8,000,000",
     unit: "円 ／ 1名",
     description: "初めての軌道上ディナーに必要なすべてを備えた基本プラン。",
@@ -29,7 +29,7 @@ export const plans: Plan[] = [
   },
   {
     name: "プレミアム地球眺望プラン",
-    englishName: "PREMIUM EARTH VIEW PLAN",
+    englishName: "",
     price: "12,800,000",
     unit: "円 ／ 1名",
     description: "地球側の特等席と専属撮影を含む、より上質な軌道体験。",
@@ -45,7 +45,7 @@ export const plans: Plan[] = [
   },
   {
     name: "プライベート・ステーションプラン",
-    englishName: "PRIVATE STATION PLAN",
+    englishName: "",
     price: "120,000,000",
     unit: "円 ／ 最大8名",
     description: "大切なゲストだけで過ごす、ステーション完全貸切プラン。",

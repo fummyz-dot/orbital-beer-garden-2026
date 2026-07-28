@@ -19,7 +19,6 @@ export function OperationStatus() {
             <p>
               <span>運航状態</span>
               <strong>打ち上げ準備完了</strong>
-              <small aria-hidden="true">LAUNCH READY</small>
             </p>
           </div>
           <p className="operation__message">
@@ -36,7 +35,6 @@ export function OperationStatus() {
             >
               <span>{item.label}</span>
               <strong>{item.value}</strong>
-              <small aria-hidden="true">{item.english}</small>
               <i aria-hidden="true" />
             </Reveal>
           ))}

@@ -25,7 +25,6 @@ export function ExtraVehicularTerrace() {
             </h2>
             <p>
               <ProtectedText>体験時間30分</ProtectedText>
-              <small aria-hidden="true">30 MINUTES ONLY</small>
             </p>
           </div>
         </Reveal>
@@ -73,9 +72,6 @@ export function ExtraVehicularTerrace() {
           <div className="eva-terrace__price">
             <span>
               <ProtectedText>船外ビールテラス追加オプション</ProtectedText>
-              <small aria-hidden="true">
-                EXTRA VEHICULAR BEER TERRACE OPTION
-              </small>
             </span>
             <p>
               <ProtectedText>30分 / 1名様</ProtectedText>
@@ -106,7 +102,6 @@ export function ExtraVehicularTerrace() {
             <span className="ui-badge ui-badge--caution">ご注意</span>
             <p>
               船外体験に関する注意事項
-              <small aria-hidden="true">EXTRA VEHICULAR SERVICE NOTES</small>
             </p>
           </div>
           <ol>
